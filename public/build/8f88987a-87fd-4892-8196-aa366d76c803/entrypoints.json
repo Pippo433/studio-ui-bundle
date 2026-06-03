@@ -1,0 +1,22 @@
+{
+  "entrypoints": {
+    "main": {
+      "js": [
+        "/bundles/pimcorestudioui/build/8f88987a-87fd-4892-8196-aa366d76c803/static/js/main.48a9ef79.js"
+      ],
+      "css": []
+    },
+    "documentEditorIframe": {
+      "js": [
+        "/bundles/pimcorestudioui/build/8f88987a-87fd-4892-8196-aa366d76c803/static/js/documentEditorIframe.29924567.js"
+      ],
+      "css": []
+    },
+    "exposeRemote": {
+      "js": [
+        "/bundles/pimcorestudioui/build/8f88987a-87fd-4892-8196-aa366d76c803/exposeRemote.js"
+      ],
+      "css": []
+    }
+  }
+}
