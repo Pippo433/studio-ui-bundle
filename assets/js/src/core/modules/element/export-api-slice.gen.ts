@@ -99,6 +99,9 @@ export type ExportCsvApiArg = {
                 | "int"
                 | "string"
                 | "bool"
+                | "items_to_batch_delete"
+                | "items_to_delete"
+                | "element_type_to_batch_delete"
                 | "items_to_restore";
             delimiter?: string;
         };
@@ -141,6 +144,9 @@ export type ExportCsvFolderApiArg = {
                 | "int"
                 | "string"
                 | "bool"
+                | "items_to_batch_delete"
+                | "items_to_delete"
+                | "element_type_to_batch_delete"
                 | "items_to_restore";
             delimiter?: string;
         };
@@ -191,6 +197,9 @@ export type ExportXlsxApiArg = {
                 | "int"
                 | "string"
                 | "bool"
+                | "items_to_batch_delete"
+                | "items_to_delete"
+                | "element_type_to_batch_delete"
                 | "items_to_restore";
         };
         elementType?: "data-object" | "object" | "asset" | "document";
@@ -233,6 +242,9 @@ export type ExportXlsxFolderApiArg = {
                 | "int"
                 | "string"
                 | "bool"
+                | "items_to_batch_delete"
+                | "items_to_delete"
+                | "element_type_to_batch_delete"
                 | "items_to_restore";
         };
         elementType?: "data-object" | "object" | "asset" | "document";
@@ -296,6 +308,8 @@ export type ExportAllFilter = {
     columnFilters: object;
     /** Sort Filter */
     sortFilter: object;
+    /** Additional Sort Filters for multi-column sorting */
+    additionalSortFilters?: object[];
 };
 export const {
     useExportDownloadCsvQuery,
